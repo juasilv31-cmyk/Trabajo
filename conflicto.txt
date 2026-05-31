@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Version rama main
+=======
+Version rama conflicto
+>>>>>>> conflicto
